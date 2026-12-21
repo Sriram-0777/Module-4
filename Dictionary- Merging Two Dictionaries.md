@@ -10,9 +10,15 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
-
-Add code here
-
+```
+a=eval(input())
+b=eval(input())
+c=a.copy()
+c.update(b)
+print(c)
+```
 ## Output
+<img width="966" height="290" alt="530331810-fcfb004a-98d5-4eb5-b339-eb4ad0690fbf" src="https://github.com/user-attachments/assets/d7fac5eb-850e-47b6-a5d8-738a09b41d0b" />
 
 ## Result
+Thus the program executed successfully.
